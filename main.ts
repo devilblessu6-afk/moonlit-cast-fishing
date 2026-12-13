@@ -1,6 +1,8 @@
 // Moonlit Cast entrypoint, written for this fishing game: it packages the moonlit dock,
 // its three screenshots and a dossier describing casting, tension reeling and the rare koi.
-const MOONLIT_TITLE = 'Moonlit Cast';
+const MOONLIT_TITLE = 'Moonlit Cast II';
+const MOONLIT_FEATURES = ['combo streaks','perfect-hook bonus','best-catch tracker','tension reeling'];
+console.log('Features:', MOONLIT_FEATURES.join(', '));
 const MOONLIT_TAGLINE = 'One dock, one lantern, whatever bites before dawn.';
 console.log(`${MOONLIT_TITLE}: ${MOONLIT_TAGLINE}`);
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
